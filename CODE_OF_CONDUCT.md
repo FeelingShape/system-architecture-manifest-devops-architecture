@@ -26,7 +26,7 @@
 
 <!-- Button 1 -->
 <div align="center">
-  <a href="https://share.google/RPbTR4VNOIjq3FJvK">
+  <a href="https://share.google/nWuXeJvaj5Y2Lx2fS">
     <img src="https://img.shields.io/badge/📖%20OPEN%20THE%20GUIDE-1A237E?style=for-the-badge&logo=google&labelColor=263238&color=9FA8DA" alt="Open the Guide" />
   </a>
 </div>
@@ -187,7 +187,7 @@ Enforce in pull requests.
 
 <!-- Button 2 -->
 <div align="center">
-  <a href="https://share.google/RPbTR4VNOIjq3FJvK">
+  <a href="https://share.google/nWuXeJvaj5Y2Lx2fS">
     <img src="https://img.shields.io/badge/🚀%20START%20THE%20GUIDE-1A237E?style=for-the-badge&logo=google&labelColor=263238&color=9FA8DA" alt="Start the Guide" />
   </a>
 </div>
@@ -308,7 +308,7 @@ Yes — via manifest references.
 
 <!-- Button 3 -->
 <div align="center">
-  <a href="https://share.google/RPbTR4VNOIjq3FJvK">
+  <a href="https://share.google/nWuXeJvaj5Y2Lx2fS">
     <img src="https://img.shields.io/badge/⬇️%20OPEN%20THE%20GUIDE-1A237E?style=for-the-badge&logo=google&labelColor=263238&color=9FA8DA" alt="Open the Guide" />
   </a>
 </div>
